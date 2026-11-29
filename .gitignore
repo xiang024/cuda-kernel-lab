@@ -1,0 +1,6 @@
+/build*/
+CMakeUserPresets.json
+*.ncu-rep
+*.nsys-rep
+*.nsys.sqlite
+__pycache__/
