@@ -1,0 +1,81 @@
+Phase 1 environment record; validation date 2026-11-29 (Europe/Paris).
+Source: uncommitted Phase 1 working tree based on the HEAD recorded below.
+Build: Release; CUDA architecture 120; C++17 / CUDA C++17.
+Precision: FP32 FMA naive; cuBLAS PEDANTIC_MATH / COMPUTE_32F_PEDANTIC.
+Benchmark command: ./build/gemm_benchmark --warmup 5 --iterations 20 --csv results/gemm/phase1_baseline.csv
+Runtime versions, GPU model, and per-run configuration are also in each CSV row.
+Telemetry snapshots: phase1_gpu_before.csv, phase1_gpu_during.csv, phase1_gpu_after.csv.
+
+$ cat /etc/os-release
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+Exit code: 0
+
+$ uname -m
+x86_64
+Exit code: 0
+
+$ gcc --version
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Exit code: 0
+
+$ g++ --version
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Exit code: 0
+
+$ cmake --version
+cmake version 3.31.11
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+Exit code: 0
+
+$ python3 --version
+Python 3.10.12
+Exit code: 0
+
+$ /usr/local/cuda-13.0/bin/nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+Exit code: 0
+
+$ /usr/local/cuda-13.0/bin/ncu --version
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2025 NVIDIA Corporation
+Version 2025.3.1.0 (build 36398880) (public-release)
+Exit code: 0
+
+$ nsys --version
+NVIDIA Nsight Systems version 2025.3.2.474-253236389321v0
+Exit code: 0
+
+$ /usr/local/cuda-13.0/bin/compute-sanitizer --version
+NVIDIA (R) Compute Sanitizer
+Copyright (c) 2020-2025 NVIDIA Corporation
+Version 2025.3.1.0 (build 36400806) (public-release)
+Exit code: 0
+
+$ git rev-parse HEAD
+fe8c0e77363b8277ea2dd70af2090c687c752ac1
+Exit code: 0
+

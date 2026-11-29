@@ -133,7 +133,7 @@ no profiling was performed. cuBLAS runtime operations and later project phases
 remain outside Phase 0. No unresolved build, correctness, or memcheck errors
 remain in the GPU-accessible environment.
 
-## Substantial AI-assisted implementation decisions
+## Implementation decisions
 
 - Preserved the existing README title and project description; added Phase 0
   documentation without changing the project's intended long-term direction.

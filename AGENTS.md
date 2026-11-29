@@ -5,8 +5,8 @@
 This independent HPC project develops a modular CUDA C++ kernel library with
 progressive optimization and reproducible performance analysis.
 
-- Phase 0: Environment validation and CUDA smoke tests (current scope).
-- Phase 1: CPU reference, naive GEMM, and cuBLAS baseline.
+- Phase 0: Environment validation and CUDA smoke tests (completed).
+- Phase 1: CPU reference, naive GEMM, and cuBLAS baseline (current scope).
 - Phase 2: Optimized GEMM kernels.
 - Phase 3: Parallel reduction.
 - Phase 4: Numerically stable and online softmax.
@@ -14,7 +14,7 @@ progressive optimization and reproducible performance analysis.
 - Phase 6: Optional Tensor Core and mixed-precision implementations.
 - Phase 7: Roofline analysis, benchmarking, and technical documentation.
 
-Stop after Phase 0 for user review. Do not implement later phases yet.
+Stop after Phase 1 for user review. Do not implement later phases yet.
 
 ## Permanent development rules
 
@@ -36,9 +36,9 @@ Stop after Phase 0 for user review. Do not implement later phases yet.
 - Do not copy entire external implementations.
 - Do not install system packages or modify NVIDIA drivers.
 - Do not commit or push changes without the user's approval.
-- Record substantial AI-assisted implementation decisions.
 
-## AI-assisted decision record
+## Technical documentation
 
 See `docs/environment.md` for Phase 0 implementation decisions, validation
-results, and environment limitations. Update the record for substantial changes.
+results, and environment limitations. See `docs/gemm_baseline.md` for Phase 1
+decisions. Update these records for substantial changes.

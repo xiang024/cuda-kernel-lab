@@ -4,6 +4,7 @@
 
 #include <cstddef>
 #include <cstdio>
+#include <limits>
 #include <stdexcept>
 #include <string>
 
@@ -29,6 +30,9 @@ template <typename T>
 class DeviceBuffer {
 public:
     explicit DeviceBuffer(std::size_t count) {
+        if (count == 0 || count > std::numeric_limits<std::size_t>::max() / sizeof(T)) {
+            throw std::invalid_argument("DeviceBuffer requires a positive, representable byte count");
+        }
         CUDA_CHECK(cudaMalloc(reinterpret_cast<void**>(&data_), count * sizeof(T)));
     }
 

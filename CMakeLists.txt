@@ -42,8 +42,34 @@ add_executable(cuda_smoke_test tests/cuda_smoke_test.cu)
 target_include_directories(cuda_smoke_test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_link_libraries(cuda_smoke_test PRIVATE CUDA::cudart)
 
+add_library(cuda_lab_gemm STATIC src/gemm_cpu.cpp src/gemm_naive.cu src/gemm_cublas.cpp)
+target_include_directories(cuda_lab_gemm PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_link_libraries(cuda_lab_gemm PUBLIC CUDA::cudart CUDA::cublas)
+# Keep the scalar CPU oracle's multiplication and accumulation distinct.
+target_compile_options(cuda_lab_gemm PRIVATE
+    $<$<COMPILE_LANG_AND_ID:CXX,GNU,Clang>:-ffp-contract=off>)
+
+add_library(gemm_validation STATIC src/gemm_validation.cpp)
+target_link_libraries(gemm_validation PUBLIC cuda_lab_gemm)
+target_compile_options(gemm_validation PRIVATE
+    $<$<COMPILE_LANG_AND_ID:CXX,GNU,Clang>:-ffp-contract=off>)
+
+add_executable(gemm_test tests/gemm_test.cpp)
+target_link_libraries(gemm_test PRIVATE gemm_validation)
+
+add_executable(gemm_benchmark benchmarks/gemm_benchmark.cpp)
+target_link_libraries(gemm_benchmark PRIVATE gemm_validation)
+string(REPLACE ";" "," CUDA_LAB_ARCHITECTURES "${CMAKE_CUDA_ARCHITECTURES}")
+target_compile_definitions(gemm_benchmark PRIVATE
+    CUDA_LAB_NVCC_VERSION="${CMAKE_CUDA_COMPILER_VERSION}"
+    CUDA_LAB_HOST_VERSION="${CMAKE_CXX_COMPILER_VERSION}"
+    CUDA_LAB_BUILD_TYPE="$<CONFIG>"
+    CUDA_LAB_ARCHITECTURES="${CUDA_LAB_ARCHITECTURES}")
+
 include(CTest)
 if(BUILD_TESTING)
     add_test(NAME cuda_smoke_test COMMAND cuda_smoke_test)
     set_tests_properties(cuda_smoke_test PROPERTIES TIMEOUT 60)
+    add_test(NAME gemm_correctness COMMAND gemm_test)
+    set_tests_properties(gemm_correctness PROPERTIES TIMEOUT 180)
 endif()
