@@ -1,0 +1,7 @@
+$ /usr/local/cuda-13.0/bin/compute-sanitizer --tool memcheck --leak-check full --error-exitcode 1 ./build-audit/gemm_performance_audit results/gemm/phase2_audit/run_04/memcheck 1 --check-only
+========= COMPUTE-SANITIZER
+Independent audit session completed; inspect per-mode status (TF32 diagnostic failures are retained).
+========= LEAK SUMMARY: 0 bytes leaked in 0 allocations
+========= ERROR SUMMARY: 0 errors
+
+Exit code: 0

@@ -1,0 +1,4 @@
+$ ./build-audit/gemm_performance_audit results/gemm/phase2_audit/run_01/session_01 1
+AUDIT FAILURE: Pre-timing audit correctness failure; see checks.csv
+
+Exit code: 1

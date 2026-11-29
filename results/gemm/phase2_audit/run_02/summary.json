@@ -1,0 +1,110 @@
+{
+  "completed_sessions": 5,
+  "completed_measurements": 120,
+  "full_gpu_comparison_records": 510,
+  "original_reported_ratio": 81.92122795,
+  "ratio_median_percent": 72.04298028680736,
+  "ratio_min_percent": 69.32686804135032,
+  "ratio_max_percent": 72.37648327745909,
+  "sessions_at_or_above_original": 0,
+  "strict_fp32_failed_rows": 0,
+  "tf32_failed_mode_criteria_rows": 5,
+  "all_old_sources_results_unchanged": true,
+  "telemetry": {
+    "1": {
+      "temperature.gpu": {
+        "min": 56.0,
+        "max": 66.0
+      },
+      "power.draw [W]": {
+        "min": 31.0,
+        "max": 70.81
+      },
+      "clocks.current.graphics [MHz]": {
+        "min": 915.0,
+        "max": 1447.0
+      },
+      "clocks.current.memory [MHz]": {
+        "min": 405.0,
+        "max": 14001.0
+      },
+      "observations": 24
+    },
+    "2": {
+      "temperature.gpu": {
+        "min": 57.0,
+        "max": 66.0
+      },
+      "power.draw [W]": {
+        "min": 20.3,
+        "max": 70.78
+      },
+      "clocks.current.graphics [MHz]": {
+        "min": 817.0,
+        "max": 1470.0
+      },
+      "clocks.current.memory [MHz]": {
+        "min": 9001.0,
+        "max": 14001.0
+      },
+      "observations": 24
+    },
+    "3": {
+      "temperature.gpu": {
+        "min": 58.0,
+        "max": 66.0
+      },
+      "power.draw [W]": {
+        "min": 19.12,
+        "max": 70.28
+      },
+      "clocks.current.graphics [MHz]": {
+        "min": 1470.0,
+        "max": 1762.0
+      },
+      "clocks.current.memory [MHz]": {
+        "min": 14001.0,
+        "max": 14001.0
+      },
+      "observations": 24
+    },
+    "4": {
+      "temperature.gpu": {
+        "min": 60.0,
+        "max": 68.0
+      },
+      "power.draw [W]": {
+        "min": 24.66,
+        "max": 71.6
+      },
+      "clocks.current.graphics [MHz]": {
+        "min": 1417.0,
+        "max": 1935.0
+      },
+      "clocks.current.memory [MHz]": {
+        "min": 9001.0,
+        "max": 14001.0
+      },
+      "observations": 24
+    },
+    "5": {
+      "temperature.gpu": {
+        "min": 60.0,
+        "max": 70.0
+      },
+      "power.draw [W]": {
+        "min": 23.07,
+        "max": 70.79
+      },
+      "clocks.current.graphics [MHz]": {
+        "min": 1147.0,
+        "max": 1417.0
+      },
+      "clocks.current.memory [MHz]": {
+        "min": 14001.0,
+        "max": 14001.0
+      },
+      "observations": 23
+    }
+  }
+}

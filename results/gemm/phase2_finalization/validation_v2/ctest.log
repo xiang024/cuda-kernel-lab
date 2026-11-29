@@ -1,0 +1,17 @@
+$ ctest --test-dir build --output-on-failure
+Internal ctest changing into directory: /home/bian/stage/Projects/cuda-kernel-lab/build
+Test project /home/bian/stage/Projects/cuda-kernel-lab/build
+    Start 1: cuda_smoke_test
+1/4 Test #1: cuda_smoke_test ..................   Passed    0.26 sec
+    Start 2: gemm_correctness
+2/4 Test #2: gemm_correctness .................   Passed    0.37 sec
+    Start 3: gemm_optimized_correctness
+3/4 Test #3: gemm_optimized_correctness .......   Passed    0.30 sec
+    Start 4: gemm_validation_regression
+4/4 Test #4: gemm_validation_regression .......   Passed    0.40 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   1.34 sec
+
+Exit code: 0

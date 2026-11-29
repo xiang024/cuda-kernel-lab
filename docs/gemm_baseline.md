@@ -1,5 +1,7 @@
 # Phase 1: GEMM foundation
 
+> Historical Phase 1 record: the results below used validation v1. Current production validation is [v2](validation_v2.md); historical PASS/scopes are not retroactively changed.
+
 Implemented and validated on 2026-11-29. Phase 0 remains functional. No packages,
 drivers, power limits, application clocks, or other system-wide settings were
 changed. Phase 2 has not started.

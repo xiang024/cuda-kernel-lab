@@ -1,0 +1,4 @@
+$ ./build-audit/gemm_performance_audit results/gemm/phase2_audit/run_04/preflight 1 --check-only
+Independent audit session completed; inspect per-mode status (TF32 diagnostic failures are retained).
+
+Exit code: 0

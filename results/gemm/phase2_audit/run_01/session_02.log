@@ -1,0 +1,22 @@
+$ ./build-audit/gemm_performance_audit results/gemm/phase2_audit/run_01/session_02 2
+session=2 naive M=1024 N=1024 K=1024 median_ms=1.46739 IQR=0.079872 pedantic_percent=12.2819 CPU_error=5.73047e-07 PASS
+session=2 bank128_k32 M=1024 N=1024 K=1024 median_ms=0.278528 IQR=0.002072 pedantic_percent=64.7059 CPU_error=5.73047e-07 PASS
+session=2 cublas_pedantic M=1024 N=1024 K=1024 median_ms=0.180224 IQR=0.002072 pedantic_percent=100 CPU_error=2.36722e-07 PASS
+session=2 cublas_fp32_no_tf32 M=1024 N=1024 K=1024 median_ms=0.180224 IQR=0.004088 pedantic_percent=100 CPU_error=2.36722e-07 PASS
+session=2 cublas_default M=1024 N=1024 K=1024 median_ms=0.180192 IQR=0.003592 pedantic_percent=100.018 CPU_error=2.36722e-07 PASS
+session=2 cublas_tf32 M=1024 N=1024 K=1024 median_ms=0.122864 IQR=0.00204799 pedantic_percent=146.686 CPU_error=0.000260332 PASS
+session=2 naive M=2048 N=2048 K=2048 median_ms=14.5321 IQR=3.48822 pedantic_percent=9.75485 CPU_error=7.69554e-07 PASS
+session=2 bank128_k32 M=2048 N=2048 K=2048 median_ms=1.90958 IQR=0.519432 pedantic_percent=74.2352 CPU_error=7.69554e-07 PASS
+session=2 cublas_pedantic M=2048 N=2048 K=2048 median_ms=1.41758 IQR=0.350632 pedantic_percent=100 CPU_error=4.99556e-07 PASS
+session=2 cublas_fp32_no_tf32 M=2048 N=2048 K=2048 median_ms=1.44333 IQR=0.35536 pedantic_percent=98.2163 CPU_error=4.99556e-07 PASS
+session=2 cublas_default M=2048 N=2048 K=2048 median_ms=1.41502 IQR=0.355088 pedantic_percent=100.181 CPU_error=4.99556e-07 PASS
+session=2 cublas_tf32 M=2048 N=2048 K=2048 median_ms=0.964624 IQR=0.221136 pedantic_percent=146.957 CPU_error=0.000288027 PASS
+session=2 naive M=513 N=769 K=257 median_ms=0.114304 IQR=0.004384 pedantic_percent=21.5006 CPU_error=2.8742e-07 PASS
+session=2 bank128_k32 M=513 N=769 K=257 median_ms=0.040928 IQR=0.001632 pedantic_percent=60.0469 CPU_error=2.8742e-07 PASS
+session=2 cublas_pedantic M=513 N=769 K=257 median_ms=0.024576 IQR=0.000312001 pedantic_percent=100 CPU_error=2.04723e-07 PASS
+session=2 cublas_fp32_no_tf32 M=513 N=769 K=257 median_ms=0.024576 IQR=3.20002e-05 pedantic_percent=100 CPU_error=2.04723e-07 PASS
+session=2 cublas_default M=513 N=769 K=257 median_ms=0.024576 IQR=0.000248 pedantic_percent=100 CPU_error=2.04723e-07 PASS
+session=2 cublas_tf32 M=513 N=769 K=257 median_ms=0.02048 IQR=2.40002e-05 pedantic_percent=120 CPU_error=0.00026134 PASS
+AUDIT FAILURE: Pre-timing audit correctness failure; see checks.csv
+
+Exit code: 1

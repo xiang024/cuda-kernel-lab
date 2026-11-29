@@ -1,0 +1,1 @@
+session,M,N,K,implementation,status,precision,math_mode,seed,warmup,iterations,median_ms,iqr_ms,min_ms,max_ms,tflops,speedup_naive,pedantic_percent,gpu_max_abs,gpu_relative_frobenius,gpu_bad_fp32_elements,gpu_fp32_criteria,cpu_max_abs,cpu_relative_frobenius,cpu_elements,cpu_scope,input_a_fnv64,input_b_fnv64

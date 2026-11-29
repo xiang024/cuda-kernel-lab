@@ -1,6 +1,7 @@
 #include "gemm.hpp"
 #include "gemm_validation.hpp"
 #include "gpu_resources.cuh"
+#include "gemm_test_utils.cuh"
 
 #include <algorithm>
 #include <cmath>
@@ -74,16 +75,18 @@ void run_case(GemmShape shape, const std::string& pattern, CublasGemm& cublas,
         for (std::size_t i = 0; i < shape.k; ++i) b[i * shape.n + i] = 1;
     }
     const auto ref = make_reference(a, b, shape, true);
-    DeviceBuffer<float> da(a.size()), db(b.size()), dc(output.size());
+    GuardedDeviceBuffer da(a.size()), db(b.size()), dc(output.size());
+    da.reset(stream); db.reset(stream); dc.reset(stream);
     CUDA_CHECK(cudaMemcpyAsync(da.data(), a.data(), a.size() * sizeof(float), cudaMemcpyHostToDevice, stream));
     CUDA_CHECK(cudaMemcpyAsync(db.data(), b.data(), b.size() * sizeof(float), cudaMemcpyHostToDevice, stream));
     for (const bool use_cublas : {false, true}) {
         // Poison output to detect incomplete writes; beta=0 must ignore old C.
-        CUDA_CHECK(cudaMemsetAsync(dc.data(), 0xff, output.size() * sizeof(float), stream));
+        dc.poison(stream);
         if (use_cublas) cublas(da.data(), db.data(), dc.data(), shape);
         else gemm_naive(da.data(), db.data(), dc.data(), shape, stream);
         CUDA_CHECK(cudaMemcpyAsync(output.data(), dc.data(), output.size() * sizeof(float), cudaMemcpyDeviceToHost, stream));
         CUDA_CHECK(cudaStreamSynchronize(stream));
+        da.check_guards(stream); db.check_guards(stream); dc.check_guards(stream);
         const auto report = compare_reference(output, ref, shape);
         std::cout << (use_cublas ? "cublas" : "naive") << " M=" << shape.m << " N=" << shape.n
                   << " K=" << shape.k << ' ' << pattern << ' ' << describe(report) << '\n';

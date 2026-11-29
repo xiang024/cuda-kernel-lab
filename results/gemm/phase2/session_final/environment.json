@@ -1,0 +1,137 @@
+{
+  "started_utc": "2026-11-29T16:40:21.965832+00:00",
+  "phase1_sha256_before": {
+    "results/gemm/phase1_baseline.csv": "7b686722ad574f89a551dbda8494034af1056dff322627fd92a0a0a586405e82",
+    "results/gemm/phase1_ctest.log": "9074bb1f9a69954391e3be5b9ac0b8de5042f18276879433c4a39b43a9f39bf7",
+    "results/gemm/phase1_environment.txt": "2aa5e804d80a44f42c17f0a5eae0c85c9e70e7f1aa15335497fbcbb83f0623cc",
+    "results/gemm/phase1_gpu_after.csv": "1fd4a283eb64a114cd7fd5aa35ce4be3ccd8cd70fc13e506bb4633e0efad9e42",
+    "results/gemm/phase1_gpu_before.csv": "6dddb7f7a9f97ceca64648e996f988671d616456d9dde459c4b0f67d3407f263",
+    "results/gemm/phase1_gpu_during.csv": "2d6b66091d299b738cca105f069cc455b4816ec25c3a058a3a05911cb971cc48",
+    "results/gemm/phase1_memcheck.log": "be43266a7d902f3876c503fc344bb7ca8b0dc750da7ca06ce64389b6b8a019db"
+  },
+  "source_sha256": {
+    "CMakeLists.txt": "8ac5cf28994b480a9c14b8e2ee00c7ecf3d110d3f96960401fbe531510d8c4ee",
+    "benchmarks/gemm_benchmark.cpp": "4fd7e40727b2d7fd0d711f1fb172788b65c76cdbf4d43f447361f84cd52fe6ef",
+    "include/cuda_utils.cuh": "7ce232ab58c494fa0ed46a0f3a8e3e06dd11c970bbded877429abd93db40b6dd",
+    "include/gemm.hpp": "bd7ceaa9e30af9d948cc3dd120fa37f124a364c5369731a191c294603f5ef243",
+    "include/gemm_kernels.hpp": "57734d20a3870acba6442432ba487f5f7bb0220075b23073e9e127ef6ab8370f",
+    "include/gemm_validation.hpp": "734fd1ff97835c23ea9d418a3feea1420f5d0fdb388e86d3f7f4643503bd2492",
+    "include/gpu_resources.cuh": "062c0e1bc2def5b9241fb8456d499e11a0d1d0ec52250d9ab5d5fb2dad8d0e31",
+    "scripts/analyze_phase2.py": "06d2596c9d3bea4057d883abb20a40124cadf56f3e3f3579de0d481d8deeb939",
+    "scripts/gpu_lock.py": "2f94723de2f632d2f50ab8012ed7cefffad214d108fdc77bffbee55c16feee46",
+    "scripts/profile_phase2.py": "10e5b4ba5e14e3eb5d7e85068966bc60e0ecb4b2a5d3478298a15e87c83990de",
+    "scripts/run_phase2.py": "8439514977265c977d24ca6e1df6f14368d87fb3138e92a316440ef1b295c41b",
+    "scripts/validate_phase2.py": "c2da6f4717cf1114d94b7ead9588447d52d1cb10b8befdeeb76676f0b3a84d9e",
+    "src/gemm_cpu.cpp": "2ba3947a20867f6c97cd9c289ababd16b1a589a8107b017a90c0ab6c2d923c22",
+    "src/gemm_cublas.cpp": "023069283cb9fa9e4ebc813c271942005ecc405ab2d1400a354af04fd5157417",
+    "src/gemm_kernels.cu": "733475e7ea2cf3b331b2336c2dd055ae049549f6eb96db17ee812d891337fce7",
+    "src/gemm_naive.cu": "9903e93931bfedf7574a61a549ff85cd1d42ebe6a4d37bb1e2023e469ce9b3ec",
+    "src/gemm_validation.cpp": "4c1a8c9bf5cec5b4230278d2c7a0891e0fcccf3a6cc76b0e9d195d857a5db068",
+    "tests/cuda_smoke_test.cu": "031c60990f77b6c2bbfa6a639d4fbe419a80e935d52fe7f05137d00ab449c9cd",
+    "tests/gemm_optimized_test.cpp": "80fd1b3c7c76a1de731e57b0322bfd51f50d17ff24f2d17e25c8e9ea3b666ac2",
+    "tests/gemm_test.cpp": "ee1e1a69dceab92c34d2fd9867722cd823fbffddf5a9a0e5dc5bc3bef5b5214c"
+  },
+  "tools": [
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "output": "3ab2e5df9d91ed0810690b9b220e2b40b3edac8f\n"
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short"
+      ],
+      "exit_code": 0,
+      "output": " M AGENTS.md\n M CMakeLists.txt\n M benchmarks/gemm_benchmark.cpp\n?? docs/gemm_optimization_results.md\n?? include/gemm_kernels.hpp\n?? results/gemm/phase2/\n?? scripts/\n?? src/gemm_kernels.cu\n?? tests/gemm_optimized_test.cpp\n"
+    },
+    {
+      "command": [
+        "cat",
+        "/etc/os-release"
+      ],
+      "exit_code": 0,
+      "output": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n"
+    },
+    {
+      "command": [
+        "cmake",
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": "cmake version 3.31.11\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).\n"
+    },
+    {
+      "command": [
+        "g++",
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+    },
+    {
+      "command": [
+        "/usr/local/cuda-13.0/bin/nvcc",
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Wed_Aug_20_01:58:59_PM_PDT_2025\nCuda compilation tools, release 13.0, V13.0.88\nBuild cuda_13.0.r13.0/compiler.36424714_0\n"
+    },
+    {
+      "command": [
+        "/usr/local/cuda-13.0/bin/ncu",
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": "NVIDIA (R) Nsight Compute Command Line Profiler\nCopyright (c) 2018-2025 NVIDIA Corporation\nVersion 2025.3.1.0 (build 36398880) (public-release)\n"
+    },
+    {
+      "command": [
+        "/usr/local/cuda-13.0/bin/compute-sanitizer",
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": "NVIDIA (R) Compute Sanitizer\nCopyright (c) 2020-2025 NVIDIA Corporation\nVersion 2025.3.1.0 (build 36400806) (public-release)\n"
+    },
+    {
+      "command": [
+        "nvidia-smi",
+        "--query-gpu=name,driver_version,compute_cap,memory.total",
+        "--format=csv"
+      ],
+      "exit_code": 0,
+      "output": "name, driver_version, compute_cap, memory.total [MiB]\nNVIDIA GeForce RTX 5070 Ti Laptop GPU, 580.126.09, 12.0, 12227 MiB\n"
+    }
+  ],
+  "settings": "No clocks, power limits, driver settings, or profiling permissions changed.",
+  "telemetry_interval_seconds": 0.5,
+  "benchmark_command": [
+    "./build/gemm_benchmark",
+    "--kernels",
+    "all",
+    "--phase2-suite",
+    "--warmup",
+    "10",
+    "--iterations",
+    "30",
+    "--csv",
+    "results/gemm/phase2/session_final/all_variants.csv"
+  ],
+  "benchmark_exit_code": 0,
+  "finished_utc": "2026-11-29T16:41:16.424931+00:00",
+  "phase1_sha256_after": {
+    "results/gemm/phase1_baseline.csv": "7b686722ad574f89a551dbda8494034af1056dff322627fd92a0a0a586405e82",
+    "results/gemm/phase1_ctest.log": "9074bb1f9a69954391e3be5b9ac0b8de5042f18276879433c4a39b43a9f39bf7",
+    "results/gemm/phase1_environment.txt": "2aa5e804d80a44f42c17f0a5eae0c85c9e70e7f1aa15335497fbcbb83f0623cc",
+    "results/gemm/phase1_gpu_after.csv": "1fd4a283eb64a114cd7fd5aa35ce4be3ccd8cd70fc13e506bb4633e0efad9e42",
+    "results/gemm/phase1_gpu_before.csv": "6dddb7f7a9f97ceca64648e996f988671d616456d9dde459c4b0f67d3407f263",
+    "results/gemm/phase1_gpu_during.csv": "2d6b66091d299b738cca105f069cc455b4816ec25c3a058a3a05911cb971cc48",
+    "results/gemm/phase1_memcheck.log": "be43266a7d902f3876c503fc344bb7ca8b0dc750da7ca06ce64389b6b8a019db"
+  },
+  "phase1_unchanged": true
+}

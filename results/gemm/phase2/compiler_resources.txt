@@ -1,0 +1,96 @@
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [9,0]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /home/bian/stage/Projects/cuda-kernel-lab/src/gemm_kernels.cu
+ptxasOptions = -v  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /home/bian/stage/Projects/cuda-kernel-lab/src/gemm_kernels.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi64ELi128ELi16ELi4ELi8ELb1ELb1EEEvPKfS3_Pfmmm:
+  REG:64 STACK:0 SHARED:13376 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi64ELi128ELi16ELi4ELi8ELb0ELb1EEEvPKfS3_Pfmmm:
+  REG:71 STACK:0 SHARED:13376 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi32ELi8ELi8ELb1ELb1EEEvPKfS3_Pfmmm:
+  REG:128 STACK:0 SHARED:33920 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi32ELi8ELi8ELb0ELb1EEEvPKfS3_Pfmmm:
+  REG:128 STACK:0 SHARED:33920 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi8ELi8ELi8ELb1ELb1EEEvPKfS3_Pfmmm:
+  REG:127 STACK:0 SHARED:9248 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi8ELi8ELi8ELb0ELb1EEEvPKfS3_Pfmmm:
+  REG:111 STACK:0 SHARED:9248 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a511warp_kernelILi128ELi128ELi64ELi32ELb1ELb1EEEvPKfS3_Pfmmm:
+  REG:115 STACK:0 SHARED:33920 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a511warp_kernelILi128ELi128ELi64ELi32ELb0ELb0EEEvPKfS3_Pfmmm:
+  REG:128 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a511warp_kernelILi128ELi128ELi64ELi32ELb1ELb0EEEvPKfS3_Pfmmm:
+  REG:94 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a511warp_kernelILi64ELi128ELi32ELi32ELb0ELb0EEEvPKfS3_Pfmmm:
+  REG:56 STACK:0 SHARED:13376 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a511warp_kernelILi64ELi128ELi32ELi32ELb1ELb0EEEvPKfS3_Pfmmm:
+  REG:54 STACK:0 SHARED:13376 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi16ELi8ELi8ELb1ELb1EEEvPKfS3_Pfmmm:
+  REG:108 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi16ELi8ELi8ELb0ELb1EEEvPKfS3_Pfmmm:
+  REG:111 STACK:0 SHARED:17472 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi64ELi64ELi16ELi8ELi4ELb1ELb1EEEvPKfS3_Pfmmm:
+  REG:72 STACK:0 SHARED:9280 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi64ELi64ELi16ELi8ELi4ELb0ELb1EEEvPKfS3_Pfmmm:
+  REG:64 STACK:0 SHARED:9280 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi16ELi8ELi8ELb1ELb0EEEvPKfS3_Pfmmm:
+  REG:128 STACK:0 SHARED:17408 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi64ELi64ELi16ELi8ELi4ELb1ELb0EEEvPKfS3_Pfmmm:
+  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi16ELi8ELi8ELb0ELb0EEEvPKfS3_Pfmmm:
+  REG:123 STACK:0 SHARED:17408 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi64ELi64ELi16ELi8ELi4ELb0ELb0EEEvPKfS3_Pfmmm:
+  REG:80 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg1d_kernelILi64EEEvPKfS3_Pfmmm:
+  REG:56 STACK:0 SHARED:5120 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg1d_kernelILi32EEEvPKfS3_Pfmmm:
+  REG:48 STACK:0 SHARED:4096 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a513shared_kernelILi32EEEvPKfS3_Pfmmm:
+  REG:38 STACK:0 SHARED:9216 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a513shared_kernelILi16EEEvPKfS3_Pfmmm:
+  REG:40 STACK:0 SHARED:3072 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a513access_kernelILb0EEEvPKfS3_Pfmmm:
+  REG:38 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function _ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a513access_kernelILb1EEEvPKfS3_Pfmmm:
+  REG:38 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_120
+code version = [9,0]
+host = linux
+compile_size = 64bit
+compressed
+identifier = /home/bian/stage/Projects/cuda-kernel-lab/src/gemm_naive.cu
+ptxasOptions = -v  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_120
+code version = [1,8]
+host = linux
+compile_size = 64bit
+identifier = /home/bian/stage/Projects/cuda-kernel-lab/src/gemm_naive.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function _ZN8cuda_lab46_GLOBAL__N__59cd5f05_13_gemm_naive_cu_cdb2ca3c17gemm_naive_kernelEPKfS2_Pfmmm:
+  REG:38 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:944 TEXTURE:0 SURFACE:0 SAMPLER:0

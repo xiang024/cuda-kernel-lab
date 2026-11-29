@@ -1,0 +1,4 @@
+cuobjdump warning : Function listed in --function '_ZN8cuda_lab46_GLOBAL__N__59cd5f05_13_gemm_naive_cu_cdb2ca3c17gemm_naive_kernelEPKfS2_Pfmmm' not found
+cuobjdump warning : Function listed in --function '_ZN8cuda_lab46_GLOBAL__N__59cd5f05_13_gemm_naive_cu_cdb2ca3c17gemm_naive_kernelEPKfS2_Pfmmm' not found
+cuobjdump warning : Function listed in --function '_ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi32ELi8ELi8ELb1ELb1EEEvPKfS3_Pfmmm' not found
+cuobjdump warning : Function listed in --function '_ZN8cuda_lab48_GLOBAL__N__7523b6be_15_gemm_kernels_cu_664759a512reg2d_kernelILi128ELi128ELi32ELi8ELi8ELb1ELb1EEEvPKfS3_Pfmmm' not found

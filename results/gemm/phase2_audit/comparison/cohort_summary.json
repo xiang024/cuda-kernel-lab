@@ -1,0 +1,45 @@
+{
+  "cohorts": [
+    {
+      "run": "run_02",
+      "condition": "16-byte prefix; interleaved poisoning (alignment diagnostic)",
+      "ratio_median": 72.04298028680736,
+      "ratio_min": 69.32686804135032,
+      "ratio_max": 72.37648327745909,
+      "above_original": 0,
+      "speedup_median": 7.4577491476946625,
+      "speedup_min": 7.322115969640721,
+      "speedup_max": 7.612703116810563
+    },
+    {
+      "run": "run_03",
+      "condition": "256-byte alignment; interleaved poisoning",
+      "ratio_median": 66.41944377927538,
+      "ratio_min": 63.86913580634593,
+      "ratio_max": 68.72969960926113,
+      "above_original": 0,
+      "speedup_median": 7.507830924048614,
+      "speedup_min": 7.321826521629419,
+      "speedup_max": 7.560487189414815
+    },
+    {
+      "run": "run_04",
+      "condition": "256-byte alignment; consecutive resident-output timing",
+      "ratio_median": 72.1835205164699,
+      "ratio_min": 63.185869314884144,
+      "ratio_max": 93.87108084878051,
+      "above_original": 2,
+      "speedup_median": 7.9781404947936565,
+      "speedup_min": 7.118207044830104,
+      "speedup_max": 9.002688875270188
+    }
+  ],
+  "completed_sessions": 15,
+  "initial_aborted_attempts": 5,
+  "completed_timing_rows": 360,
+  "initial_partial_timing_rows": 36,
+  "mixed_condition_ratio_median": 69.32686804135032,
+  "mixed_condition_ratio_min": 63.185869314884144,
+  "mixed_condition_ratio_max": 93.87108084878051,
+  "warning": "Pooling different alignment and scheduling conditions is descriptive only; use stratified results."
+}

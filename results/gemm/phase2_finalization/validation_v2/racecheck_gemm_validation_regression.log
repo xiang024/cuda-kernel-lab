@@ -1,0 +1,35 @@
+$ /usr/local/cuda-13.0/bin/compute-sanitizer --tool racecheck --error-exitcode 1 ./build/gemm_validation_regression
+========= COMPUTE-SANITIZER
+PASS regression: analytic complete reference accepted
+PASS regression: formerly unsampled local 0.1 error rejected elementwise
+PASS regression: local-error regression would pass Frobenius alone
+PASS regression: complete GPU cross-check rejects local corruption
+PASS regression: matching wrong outputs cannot validate one another
+PASS regression: multiple localized errors rejected
+PASS regression: NaN/Inf rejected over full output
+PASS regression: NaN/Inf rejected over full output
+PASS regression: NaN/Inf rejected over full output
+PASS regression: one-ULP rounding within the theoretical bound accepted
+PASS regression: finite output from prior inputs rejected
+PASS regression: partial reference cannot produce PASS
+PASS regression: partial output cannot produce PASS
+PASS regression: invalid magnitude sum rejected
+PASS regression: unusable gamma bound rejected
+PASS regression: numeric equality is distinct from bitwise equality
+PASS regression: bitwise identity explicitly counted
+PASS regression: reference multiplication is independently FP64
+PASS regression: reference accumulation is independently FP64
+PASS regression: guard regions retain original 256-byte alignment
+PASS regression: fresh fixture output passes
+PASS regression: no-op computation cannot retain previous PASS
+PASS regression: single missing GPU store rejected
+PASS regression: exact guard bits detect even a NaN canary overwrite
+PASS regression: exact guard bits detect even a NaN canary overwrite
+PASS regression: complete FP64 device oracle agrees with independent full CPU oracle
+PASS regression: device reference covers every output
+PASS regression: complete FP64 device oracle agrees with independent full CPU oracle
+PASS regression: device reference covers every output
+PASS 29 validation regressions; fp32_forward_v2_full
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+
+Exit code: 0

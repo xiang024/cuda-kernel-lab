@@ -1,0 +1,4 @@
+$ ./build-audit/gemm_performance_audit results/gemm/phase2_audit/run_01/preflight 1 --check-only
+Independent audit session completed successfully.
+
+Exit code: 0

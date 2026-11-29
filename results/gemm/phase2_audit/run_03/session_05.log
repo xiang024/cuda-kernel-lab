@@ -1,0 +1,28 @@
+$ ./build-audit/gemm_performance_audit results/gemm/phase2_audit/run_03/session_05 5
+session=5 naive M=4096 N=4096 K=4096 median_ms=140.697 IQR=14.8247 pedantic_percent=9.09064 CPU_error=1.09012e-06 PASS
+session=5 bank128_k32 M=4096 N=4096 K=4096 median_ms=18.6095 IQR=1.99529 pedantic_percent=68.7297 CPU_error=1.09012e-06 PASS
+session=5 cublas_pedantic M=4096 N=4096 K=4096 median_ms=12.7903 IQR=1.54095 pedantic_percent=100 CPU_error=1.09012e-06 PASS
+session=5 cublas_fp32_no_tf32 M=4096 N=4096 K=4096 median_ms=12.5915 IQR=1.11334 pedantic_percent=101.579 CPU_error=1.09012e-06 PASS
+session=5 cublas_default M=4096 N=4096 K=4096 median_ms=12.8246 IQR=1.4574 pedantic_percent=99.7324 CPU_error=1.09012e-06 PASS
+session=5 cublas_tf32 M=4096 N=4096 K=4096 median_ms=8.90419 IQR=0.865024 pedantic_percent=143.643 CPU_error=0.000265813 FAIL
+session=5 naive M=1024 N=1024 K=1024 median_ms=1.44998 IQR=0.00176796 pedantic_percent=11.7232 CPU_error=6.32346e-07 PASS
+session=5 bank128_k32 M=1024 N=1024 K=1024 median_ms=0.270336 IQR=0.00154401 pedantic_percent=62.8788 CPU_error=6.32346e-07 PASS
+session=5 cublas_pedantic M=1024 N=1024 K=1024 median_ms=0.169984 IQR=0.004096 pedantic_percent=100 CPU_error=2.59256e-07 PASS
+session=5 cublas_fp32_no_tf32 M=1024 N=1024 K=1024 median_ms=0.169984 IQR=0.004096 pedantic_percent=100 CPU_error=2.59256e-07 PASS
+session=5 cublas_default M=1024 N=1024 K=1024 median_ms=0.169984 IQR=0.00560801 pedantic_percent=100 CPU_error=2.59256e-07 PASS
+session=5 cublas_tf32 M=1024 N=1024 K=1024 median_ms=0.108544 IQR=0.000896001 pedantic_percent=156.604 CPU_error=0.000262348 PASS
+session=5 naive M=2048 N=2048 K=2048 median_ms=14.3758 IQR=2.9889 pedantic_percent=9.56273 CPU_error=7.77441e-07 PASS
+session=5 bank128_k32 M=2048 N=2048 K=2048 median_ms=1.86368 IQR=0.382496 pedantic_percent=73.7637 CPU_error=7.77441e-07 PASS
+session=5 cublas_pedantic M=2048 N=2048 K=2048 median_ms=1.37472 IQR=0.317928 pedantic_percent=100 CPU_error=4.5308e-07 PASS
+session=5 cublas_fp32_no_tf32 M=2048 N=2048 K=2048 median_ms=1.36499 IQR=0.301312 pedantic_percent=100.713 CPU_error=4.5308e-07 PASS
+session=5 cublas_default M=2048 N=2048 K=2048 median_ms=1.36397 IQR=0.321 pedantic_percent=100.788 CPU_error=4.5308e-07 PASS
+session=5 cublas_tf32 M=2048 N=2048 K=2048 median_ms=0.932864 IQR=0.210944 pedantic_percent=147.366 CPU_error=0.000269326 PASS
+session=5 naive M=513 N=769 K=257 median_ms=0.110592 IQR=0.000368003 pedantic_percent=22.2222 CPU_error=2.88956e-07 PASS
+session=5 bank128_k32 M=513 N=769 K=257 median_ms=0.040752 IQR=0.002048 pedantic_percent=60.3062 CPU_error=2.88956e-07 PASS
+session=5 cublas_pedantic M=513 N=769 K=257 median_ms=0.024576 IQR=0.001016 pedantic_percent=100 CPU_error=2.05871e-07 PASS
+session=5 cublas_fp32_no_tf32 M=513 N=769 K=257 median_ms=0.024576 IQR=2.40002e-05 pedantic_percent=100 CPU_error=2.05871e-07 PASS
+session=5 cublas_default M=513 N=769 K=257 median_ms=0.024576 IQR=3.20002e-05 pedantic_percent=100 CPU_error=2.05871e-07 PASS
+session=5 cublas_tf32 M=513 N=769 K=257 median_ms=0.02048 IQR=0 pedantic_percent=120 CPU_error=0.000261887 PASS
+Independent audit session completed; inspect per-mode status (TF32 diagnostic failures are retained).
+
+Exit code: 0
