@@ -1,0 +1,10 @@
+GPU: NVIDIA GeForce RTX 5070 Ti Laptop GPU, device=0, cc=12.0, runtime=13000, driver_api=13000
+Build: Release, NVCC=13.0.88, host=11.4.0, arch=120
+Timing: CUDA events around output reset + baseline reduction; resident input.
+Effective GB/s is n*sizeof(float)/median time, not measured DRAM traffic.
+n=256 median_ms=0.003968 IQR_ms=0.00056 min_ms=0.00272 max_ms=0.0136 effective_input_GB/s=0.2580645 correctness=PASS
+n=4096 median_ms=0.006192 IQR_ms=0.0005679998 min_ms=0.004384 max_ms=0.015456 effective_input_GB/s=2.645995 correctness=PASS
+n=65536 median_ms=0.03696 IQR_ms=0.0005360004 min_ms=0.036096 max_ms=0.045504 effective_input_GB/s=7.092641 correctness=PASS
+n=1000003 median_ms=0.518528 IQR_ms=0.00248 min_ms=0.51568 max_ms=0.52752 effective_input_GB/s=7.714168 correctness=PASS
+n=4194305 median_ms=2.169472 IQR_ms=0.006167948 min_ms=2.155616 max_ms=2.179168 effective_input_GB/s=7.733319 correctness=PASS
+n=16777216 median_ms=21.7808 IQR_ms=0.1068878 min_ms=21.61613 max_ms=22.02445 effective_input_GB/s=3.081102 correctness=PASS

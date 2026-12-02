@@ -74,8 +74,43 @@ target_compile_definitions(gemm_benchmark PRIVATE
     CUDA_LAB_BUILD_TYPE="$<CONFIG>"
     CUDA_LAB_ARCHITECTURES="${CUDA_LAB_ARCHITECTURES}")
 
+find_path(CUDA_LAB_CUB_INCLUDE_DIR cub/device/device_reduce.cuh
+    HINTS ${CUDAToolkit_INCLUDE_DIRS} PATH_SUFFIXES cccl)
+if(NOT CUDA_LAB_CUB_INCLUDE_DIR)
+    message(FATAL_ERROR "CUB headers not found in the selected CUDA toolkit; set CUDA_LAB_CUB_INCLUDE_DIR")
+endif()
+message(STATUS "CUB header root: ${CUDA_LAB_CUB_INCLUDE_DIR}")
+add_library(cuda_lab_reduction STATIC
+    src/reduction_cpu.cpp src/reduction_baseline.cu src/reduction_shared.cu
+    src/reduction_warp.cu src/reduction_two_stage.cu src/reduction_cub.cu)
+target_include_directories(cuda_lab_reduction PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_include_directories(cuda_lab_reduction SYSTEM PRIVATE ${CUDA_LAB_CUB_INCLUDE_DIR})
+target_link_libraries(cuda_lab_reduction PUBLIC CUDA::cudart)
+target_compile_options(cuda_lab_reduction PRIVATE
+    $<$<COMPILE_LANG_AND_ID:CXX,GNU,Clang>:-ffp-contract=off>
+    $<$<COMPILE_LANGUAGE:CUDA>:-lineinfo;--ftz=false>)
+add_executable(reduction_test tests/reduction_test.cpp)
+target_link_libraries(reduction_test PRIVATE cuda_lab_reduction)
+add_executable(reduction_benchmark benchmarks/reduction_benchmark.cpp)
+target_link_libraries(reduction_benchmark PRIVATE cuda_lab_reduction)
+target_compile_definitions(reduction_benchmark PRIVATE
+    CUDA_LAB_NVCC_VERSION="${CMAKE_CUDA_COMPILER_VERSION}"
+    CUDA_LAB_HOST_VERSION="${CMAKE_CXX_COMPILER_VERSION}"
+    CUDA_LAB_BUILD_TYPE="$<CONFIG>"
+    CUDA_LAB_ARCHITECTURES="${CUDA_LAB_ARCHITECTURES}")
+
 include(CTest)
 if(BUILD_TESTING)
+    add_test(NAME reduction_baseline_correctness COMMAND reduction_test --variant atomic_block)
+    set_tests_properties(reduction_baseline_correctness PROPERTIES TIMEOUT 180)
+    add_test(NAME reduction_shared_correctness COMMAND reduction_test --variant shared_tree)
+    set_tests_properties(reduction_shared_correctness PROPERTIES TIMEOUT 180)
+    add_test(NAME reduction_warp_correctness COMMAND reduction_test --variant warp_shuffle)
+    set_tests_properties(reduction_warp_correctness PROPERTIES TIMEOUT 180)
+    add_test(NAME reduction_two_stage_correctness COMMAND reduction_test --variant two_stage)
+    set_tests_properties(reduction_two_stage_correctness PROPERTIES TIMEOUT 300)
+    add_test(NAME reduction_cub_correctness COMMAND reduction_test --variant cub)
+    set_tests_properties(reduction_cub_correctness PROPERTIES TIMEOUT 300)
     add_test(NAME cuda_smoke_test COMMAND cuda_smoke_test)
     set_tests_properties(cuda_smoke_test PROPERTIES TIMEOUT 60)
     add_test(NAME gemm_correctness COMMAND gemm_test)

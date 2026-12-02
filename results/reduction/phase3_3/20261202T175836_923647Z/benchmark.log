@@ -1,0 +1,23 @@
+GPU: NVIDIA GeForce RTX 5070 Ti Laptop GPU, device=0, cc=12.0, runtime=13000, driver_api=13000
+Build: Release, NVCC=13.0.88, host=11.4.0, arch=120
+Timing: complete overwrite-sum operation; resident input. Atomic includes reset; non-atomic variants write directly.
+Variant order alternates forward/reverse; with 3+ variants rotate the starting point every 2 iterations.
+Effective GB/s is n*sizeof(float)/median time, not measured DRAM traffic.
+variant=atomic_block n=256 median_ms=0.0072 IQR_ms=0.001904 min_ms=0.005856 max_ms=0.01168 effective_input_GB/s=0.1422222 correctness=PASS
+variant=shared_tree n=256 median_ms=0.00616 IQR_ms=0.000656 min_ms=0.004896 max_ms=0.019168 effective_input_GB/s=0.1662338 correctness=PASS
+variant=warp_shuffle n=256 median_ms=0.005888 IQR_ms=0.001424 min_ms=0.002176 max_ms=0.009344 effective_input_GB/s=0.173913 correctness=PASS
+variant=atomic_block n=4096 median_ms=0.00944 IQR_ms=0.000736 min_ms=0.00816 max_ms=0.012928 effective_input_GB/s=1.735593 correctness=PASS
+variant=shared_tree n=4096 median_ms=0.008416 IQR_ms=0.0005599998 min_ms=0.007552 max_ms=0.013056 effective_input_GB/s=1.946768 correctness=PASS
+variant=warp_shuffle n=4096 median_ms=0.008336 IQR_ms=0.000464 min_ms=0.006944 max_ms=0.013344 effective_input_GB/s=1.965451 correctness=PASS
+variant=atomic_block n=65536 median_ms=0.04032 IQR_ms=0.0005040001 min_ms=0.039648 max_ms=0.046112 effective_input_GB/s=6.501587 correctness=PASS
+variant=shared_tree n=65536 median_ms=0.039392 IQR_ms=0.001624001 min_ms=0.038656 max_ms=0.057088 effective_input_GB/s=6.654753 correctness=PASS
+variant=warp_shuffle n=65536 median_ms=0.039104 IQR_ms=0.0007919986 min_ms=0.038432 max_ms=0.049888 effective_input_GB/s=6.703764 correctness=PASS
+variant=atomic_block n=1000003 median_ms=0.52 IQR_ms=0.003592029 min_ms=0.516736 max_ms=0.527904 effective_input_GB/s=7.692331 correctness=PASS
+variant=shared_tree n=1000003 median_ms=0.521072 IQR_ms=0.00301601 min_ms=0.517984 max_ms=0.531968 effective_input_GB/s=7.676505 correctness=PASS
+variant=warp_shuffle n=1000003 median_ms=0.520448 IQR_ms=0.003880009 min_ms=0.517056 max_ms=0.527968 effective_input_GB/s=7.685709 correctness=PASS
+variant=atomic_block n=4194305 median_ms=2.181056 IQR_ms=0.004416049 min_ms=2.167776 max_ms=2.1888 effective_input_GB/s=7.692246 correctness=PASS
+variant=shared_tree n=4194305 median_ms=2.186176 IQR_ms=0.005880117 min_ms=2.169696 max_ms=2.198336 effective_input_GB/s=7.674231 correctness=PASS
+variant=warp_shuffle n=4194305 median_ms=2.181456 IQR_ms=0.002704084 min_ms=2.170112 max_ms=2.191168 effective_input_GB/s=7.690836 correctness=PASS
+variant=atomic_block n=16777216 median_ms=21.78794 IQR_ms=0.1411214 min_ms=21.61962 max_ms=22.29677 effective_input_GB/s=3.080093 correctness=PASS
+variant=shared_tree n=16777216 median_ms=21.81997 IQR_ms=0.1209931 min_ms=21.60979 max_ms=22.83104 effective_input_GB/s=3.075571 correctness=PASS
+variant=warp_shuffle n=16777216 median_ms=21.89045 IQR_ms=0.1707439 min_ms=21.6879 max_ms=22.37395 effective_input_GB/s=3.065669 correctness=PASS

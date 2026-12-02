@@ -1,9 +1,32 @@
 # cuda-kernel-lab
 
-Progressive FP32 CUDA GEMM optimization on an NVIDIA Blackwell laptop GPU,
+Progressive FP32 CUDA GEMM and parallel reduction on an NVIDIA Blackwell laptop GPU,
 with independent CPU validation and reproducible performance experiments.
 
-This independent HPC project implements 19 selectable CUDA configurations,
+Parallel reduction includes four selectable custom FP32 kernels plus CUB.
+The [numerical validation archive](results/reduction/validation/20261202T193959_202945Z/summary.json)
+passed 22 checks: 677 numerical comparisons, CTest 5/5 and 20 sanitizer runs;
+573 direct cases matched the once-rounded FP64 reference bits. On approximately
+1-GiB inputs, three-session per-length medians were 98.84%-99.05% of CUB
+throughput (observed envelope 97.71%-99.17%). The separate initial five-variant
+64-MiB result was 89.36%. These operation-throughput observations are not a
+stable-performance guarantee or measured DRAM bandwidth.
+
+| Reduction documentation | Contents |
+| --- | --- |
+| [Design and usage](docs/reduction.md) | Kernels, APIs, numerical criteria and unified benchmark commands |
+| [Performance results](docs/reduction_results.md) | Separate cohorts, full tables, charts and offline reproduction |
+| [Validation and final review](docs/reduction_validation.md) | Complete archive, repeat checks, scope and resume wording |
+
+Use `python3 scripts/run_reduction.py` for all five variants, or add
+`--variants two_stage,cub` for a selected comparison. Numerical kernels and
+historical data are unchanged by this entry-point/documentation consolidation.
+The user verified its selected/default modes with 2100 passing timed outputs;
+see [entry-point acceptance](docs/reduction_validation.md#consolidated-runner-acceptance).
+Optional float4/tuning/automatic
+reduction dispatch and Phase 4 remain future work.
+
+This independent HPC project implements 19 selectable CUDA GEMM configurations,
 from a naive baseline and strided-access control through shared-memory tiling,
 register tiling, float4 loads, shared-memory layout changes, warp tiling, and
 software-prefetched double buffering. A persistent cuBLAS FP32 pedantic baseline
@@ -71,7 +94,7 @@ claim of outperforming cuBLAS. Dynamic clocks and laptop load affect timings.
 
 ## Build
 
-Requirements: CMake 3.24+, C++17 host compiler, CUDA C++17 toolkit with cuBLAS,
+Requirements: CMake 3.24+, C++17 host compiler, CUDA C++17 toolkit with cuBLAS and CUB,
 and an accessible compatible NVIDIA GPU. The locally validated toolchain is
 Ubuntu 22.04.5, GCC 11.4, CUDA 13.0 / NVCC 13.0.88, and driver 580.126.09.
 The analysis script additionally uses the existing Python matplotlib/NumPy
@@ -164,17 +187,18 @@ python3 scripts/profile_phase2.py
 
 ## Project structure and roadmap
 
-- `include/`: GEMM contract, variant registry, validation, and CUDA resource owners.
-- `src/`: scalar FP64 CPU reference, original naive/CuBLAS wrappers, optimized kernels.
-- `tests/`: vector-add smoke test, Phase 1 and Phase 2 correctness suites.
-- `benchmarks/`: configurable event-timed GEMM benchmark.
+- `include/`: GEMM/reduction APIs, validation, variant registry and CUDA resource owners.
+- `src/`: CPU references, CUDA GEMM/reduction variants and cuBLAS/CUB wrappers.
+- `tests/`: CUDA smoke test, GEMM correctness suites and reduction validation.
+- `benchmarks/`: configurable CUDA-event GEMM and reduction benchmarks.
 - `scripts/`: validation, benchmark/telemetry capture, chart export, and profiling.
 - `results/gemm/`: original Phase 1 records and separate Phase 2 experiments.
+- `results/reduction/`: stage histories, validation, analysis and a compressed pre-consolidation source bundle.
 - `docs/`: mathematical explanation, numerical policy, full results, and limitations.
 
-Phases 0-2 are complete. Reduction, Softmax, Attention, mixed precision, and
-Tensor Cores remain future work. This is a focused FP32 GEMM portfolio project,
-not a general replacement for cuBLAS. Slower meaningful variants are retained;
+Phases 0-3 core implementations and declared validation are complete. Softmax,
+Attention, mixed precision and Tensor Cores remain future work. The current
+project focuses on reproducible FP32 GEMM and reduction. Slower meaningful variants are retained;
 an explicitly invalid overlapping experiment is excluded from all claims.
 
 See [AGENTS.md](AGENTS.md), the [Phase 0 environment](docs/environment.md),

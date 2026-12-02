@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="5"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="bian-Legion-R9000P-ADR10H"
+	time="3"
+	timestamp="2026-12-02T20:40:02"
+	>
+	<testcase name="reduction_baseline_correctness" classname="reduction_baseline_correctness" time="1.01104" status="run">
+		<properties/>
+		<system-out>variant=atomic_block n=0 threads=1 accuracy_target_threads=1 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=atomic_block n=0 threads=127 accuracy_target_threads=127 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=atomic_block n=0 threads=256 accuracy_target_threads=256 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=atomic_block n=1 threads=1 accuracy_target_threads=1 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=3.13303e-08 rounded_reference_bits_equal=1
+variant=atomic_block n=1 threads=127 accuracy_target_threads=127 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=3.13303e-08 rounded_reference_bits_equal=1
+variant=atomic_block n=1 threads=256 accuracy_target_threads=256 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=3.13303e-08 rounded_reference_bits_equal=1
+variant=atomic_...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="reduction_shared_correctness" classname="reduction_shared_correctness" time="0.984145" status="run">
+		<properties/>
+		<system-out>variant=shared_tree n=0 threads=1 accuracy_target_threads=1 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=shared_tree n=0 threads=127 accuracy_target_threads=127 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=shared_tree n=0 threads=256 accuracy_target_threads=256 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=shared_tree n=1 threads=1 accuracy_target_threads=1 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=1.56651e-08 rounded_reference_bits_equal=1
+variant=shared_tree n=1 threads=127 accuracy_target_threads=127 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=1.25321e-07 rounded_reference_bits_equal=1
+variant=shared_tree n=1 threads=256 accuracy_target_threads=256 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=1.40986e-07 rounded_reference_bits_equal=1
+variant=shared_tree n...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="reduction_warp_correctness" classname="reduction_warp_correctness" time="0.989606" status="run">
+		<properties/>
+		<system-out>variant=warp_shuffle n=0 threads=1 accuracy_target_threads=1 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=warp_shuffle n=0 threads=127 accuracy_target_threads=127 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=warp_shuffle n=0 threads=256 accuracy_target_threads=256 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=warp_shuffle n=1 threads=1 accuracy_target_threads=1 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=1.56651e-08 rounded_reference_bits_equal=1
+variant=warp_shuffle n=1 threads=127 accuracy_target_threads=127 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=1.25321e-07 rounded_reference_bits_equal=1
+variant=warp_shuffle n=1 threads=256 accuracy_target_threads=256 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=1.40986e-07 rounded_reference_bits_equal=1
+variant=warp_sh...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="reduction_two_stage_correctness" classname="reduction_two_stage_correctness" time="0.378129" status="run">
+		<properties/>
+		<system-out>variant=two_stage n=0 threads=1 accuracy_target_threads=1 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=two_stage n=0 threads=127 accuracy_target_threads=127 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=two_stage n=0 threads=256 accuracy_target_threads=256 pattern=0 first_stage_blocks=0 abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=two_stage n=1 threads=1 accuracy_target_threads=1 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=3.13303e-08 rounded_reference_bits_equal=1
+variant=two_stage n=1 threads=127 accuracy_target_threads=127 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=2.50642e-07 rounded_reference_bits_equal=1
+variant=two_stage n=1 threads=256 accuracy_target_threads=256 pattern=0 first_stage_blocks=1 abs_error=0 rel_error=0 bound=2.81973e-07 rounded_reference_bits_equal=1
+variant=two_stage n=2 threads=1 a...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="reduction_cub_correctness" classname="reduction_cub_correctness" time="0.367858" status="run">
+		<properties/>
+		<system-out>variant=cub n=0 threads=auto accuracy_target_threads=1 pattern=0 first_stage_blocks=library abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=cub n=0 threads=auto accuracy_target_threads=127 pattern=0 first_stage_blocks=library abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=cub n=0 threads=auto accuracy_target_threads=256 pattern=0 first_stage_blocks=library abs_error=0 rel_error=0 bound=4.94066e-324 rounded_reference_bits_equal=1
+variant=cub n=1 threads=auto accuracy_target_threads=1 pattern=0 first_stage_blocks=library abs_error=0 rel_error=0 bound=3.13303e-08 rounded_reference_bits_equal=1
+variant=cub n=1 threads=auto accuracy_target_threads=127 pattern=0 first_stage_blocks=library abs_error=0 rel_error=0 bound=2.50642e-07 rounded_reference_bits_equal=1
+variant=cub n=1 threads=auto accuracy_target_threads=256 pattern=0 first_stage_blocks=library abs_error=0 rel_error=0 bound=2.81973e-07 rounded_reference_bits_equal=1
+variant=cub n=2 threads...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+</testsuite>

@@ -1,0 +1,19 @@
+$ /home/bian/.local/bin/ctest --test-dir /home/bian/stage/Projects/cuda-kernel-lab/build -R '^reduction_(baseline|shared|warp|two_stage|cub)_correctness$' --output-on-failure --output-junit /home/bian/stage/Projects/cuda-kernel-lab/results/reduction/validation/20261202T193959_202945Z/ctest.xml
+Internal ctest changing into directory: /home/bian/stage/Projects/cuda-kernel-lab/build
+Test project /home/bian/stage/Projects/cuda-kernel-lab/build
+    Start 1: reduction_baseline_correctness
+1/5 Test #1: reduction_baseline_correctness ....   Passed    1.01 sec
+    Start 2: reduction_shared_correctness
+2/5 Test #2: reduction_shared_correctness ......   Passed    0.98 sec
+    Start 3: reduction_warp_correctness
+3/5 Test #3: reduction_warp_correctness ........   Passed    0.99 sec
+    Start 4: reduction_two_stage_correctness
+4/5 Test #4: reduction_two_stage_correctness ...   Passed    0.38 sec
+    Start 5: reduction_cub_correctness
+5/5 Test #5: reduction_cub_correctness .........   Passed    0.37 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   3.73 sec
+
+Exit code: 0
