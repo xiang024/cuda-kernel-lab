@@ -1,9 +1,0 @@
-$ ./build-audit/original_validator_probe
-Known wrong entry 1: expected 1, got 1.1
-Old sampled CPU check: max_abs=0.000000e+00 relative_frobenius=0.000000e+00 atol_max=9.770202e-04 rtol=1.000000e-04 PASS
-Old full GPU check: max_abs=1.000000e-01 relative_frobenius=2.441407e-05 atol_max=8.001954e+00 rtol=1.000000e-04 PASS
-NaN rejected: 1
-Inf rejected: 1
-A no-op timed launch after a correct precheck would retain a matching finite output: 1
-
-Exit code: 0

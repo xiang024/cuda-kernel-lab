@@ -4,20 +4,6 @@ CMakeUserPresets.json
 *.nsys-rep
 *.nsys.sqlite
 __pycache__/
-
-# Local-only reduction exports; published numerical evidence remains tracked.
-/results/reduction/**/CMakeCache.txt
-/results/reduction/analysis/phase3_5_large_three_sessions/cub_ratio.png
-/results/reduction/analysis/phase3_5_large_three_sessions/operation_latency.png
-/results/reduction/benchmarks/20261202T224810_993775Z/telemetry_errors.log
-/results/reduction/benchmarks/20261202T224821_062543Z/telemetry_errors.log
-/results/reduction/phase3_1/20261202T171802_649218Z/telemetry_errors.log
-/results/reduction/phase3_1/20261202T172135_138282Z/telemetry_errors.log
-/results/reduction/phase3_1/20261202T172137_287345Z/telemetry_errors.log
-/results/reduction/phase3_2/20261202T173654_918197Z/telemetry_errors.log
-/results/reduction/phase3_3/20261202T175836_923647Z/telemetry_errors.log
-/results/reduction/phase3_4/20261202T182139_296600Z/telemetry_errors.log
-/results/reduction/phase3_5/20261202T184932_971063Z/telemetry_errors.log
-/results/reduction/phase3_5/20261202T190326_377168Z/telemetry_errors.log
-/results/reduction/phase3_5/20261202T190816_264326Z/telemetry_errors.log
-/results/reduction/phase3_5/20261202T190902_013669Z/telemetry_errors.log
+*.pyc
+telemetry_errors.log
+CMakeCache.txt

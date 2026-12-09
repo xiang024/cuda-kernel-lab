@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Archive user-run Phase 3 validation; no build, benchmark or GPU-setting changes."""
+"""Run and archive the reduction correctness and Compute Sanitizer validation suite."""
 import argparse
 import csv
 from datetime import datetime, timezone

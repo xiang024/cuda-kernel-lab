@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Attempt Nsight counters; record permission failures without changing settings."""
+"""Collect Nsight Compute metrics for selected GEMM kernels."""
 import argparse
 import json
 from pathlib import Path

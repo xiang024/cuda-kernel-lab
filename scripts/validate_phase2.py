@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run GPU validation without changing drivers or profiling permissions."""
+"""Run the full GEMM correctness, regression, and Compute Sanitizer validation suite."""
 import argparse
 from pathlib import Path
 import subprocess

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline audit/plots of complete two_stage,CUB sessions; never runs CUDA work."""
+"""Aggregate recorded two_stage vs. CUB reduction sessions and export comparison charts."""
 import argparse
 import csv
 import hashlib

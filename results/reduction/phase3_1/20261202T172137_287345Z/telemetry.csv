@@ -1,5 +1,0 @@
-timestamp, index, uuid, name, pstate, temperature.gpu, power.draw [W], power.limit [W], clocks.current.graphics [MHz], clocks.current.memory [MHz], utilization.gpu [%]
-2026/12/02 18:21:37.367, 0, GPU-87ea7693-e02d-e098-dc31-147c530bb909, NVIDIA GeForce RTX 5070 Ti Laptop GPU, P0, 48, 36.33 W, [N/A], 2782 MHz, 14001 MHz, 100 %
-2026/12/02 18:21:37.909, 0, GPU-87ea7693-e02d-e098-dc31-147c530bb909, NVIDIA GeForce RTX 5070 Ti Laptop GPU, P0, 48, 30.64 W, [N/A], 2445 MHz, 14001 MHz, 2 %
-2026/12/02 18:21:38.428, 0, GPU-87ea7693-e02d-e098-dc31-147c530bb909, NVIDIA GeForce RTX 5070 Ti Laptop GPU, P0, 48, 33.28 W, [N/A], 2445 MHz, 14001 MHz, 100 %
-2026/12/02 18:21:38.947, 0, GPU-87ea7693-e02d-e098-dc31-147c530bb909, NVIDIA GeForce RTX 5070 Ti Laptop GPU, P0, 49, 39.29 W, [N/A], 2445 MHz, 14001 MHz, 100 %

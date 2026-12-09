@@ -1,5 +1,0 @@
-GPU: NVIDIA GeForce RTX 5070 Ti Laptop GPU CUDA runtime=13000 driver API=13000 cuBLAS=130101 FP32_PEDANTIC (TF32 disabled)
-Measured naive M=1024 N=1024 K=1024 median_ms=1.27437 max_abs=1.907349e-05 relative_frobenius=5.025508e-07 atol_max=6.675949e-02 rtol=1.000000e-04 PASS
-Measured cublas M=1024 N=1024 K=1024 median_ms=0.250512 max_abs=7.629395e-06 relative_frobenius=2.521327e-07 atol_max=6.675949e-02 rtol=1.000000e-04 PASS
-All selected implementations verified against CPU and full cuBLAS output.
-Results written to build/profile_naive.csv

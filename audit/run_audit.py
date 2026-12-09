@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent fresh-process replication; no system changes or old-result writes."""
+"""Run multi-session independent GEMM replication benchmarks with GPU telemetry."""
 import argparse
 import csv
 from datetime import datetime, timezone

@@ -1,2 +1,0 @@
-timestamp, name, driver_version, pstate, temperature.gpu, power.draw [W], power.limit [W], clocks.current.graphics [MHz], clocks.current.memory [MHz]
-2026/11/29 13:44:19.872, NVIDIA GeForce RTX 5070 Ti Laptop GPU, 580.126.09, P8, 55, 17.04 W, [N/A], 847 MHz, 405 MHz
